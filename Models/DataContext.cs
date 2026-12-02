@@ -1,12 +1,9 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
 using aznews.Areas.Admin.Models;
 using aznews.Models;
+using aznew.Models;
 
-namespace aznew.Models
+namespace aznews.Models
 {
     public class DataContext : DbContext
     {
@@ -18,5 +15,11 @@ namespace aznew.Models
         public DbSet<viewPostMenu> viewPostMenus { get; set; }
         public DbSet<AdminMenu> AdminMenus { get; set; }
         public DbSet<tblPost> Posts { get; set; }
+        public DbSet<AdminUser> AdminUsers { get; set; }
+        public DbSet<tblProduct> Products { get; set; }
+        public DbSet<tblOrder> Orders { get; set; }
+        public DbSet<tblPayment> Payments { get; set; }
+        public DbSet<tblOrderDetail> OrderDetails { get; set; }
+        public DbSet<tblPostChunk> PostChunks { get; set; }
     }
 }

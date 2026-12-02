@@ -1,0 +1,43 @@
+
+@model aznews.Models.tblOrder
+
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<div class="container my-5 text-center">
+
+    <h2 class="text-success">
+        Đặt hàng thành công!
+    </h2>
+
+    <p>
+        Mã đơn hàng:
+        <strong>#@Model.OrderID</strong>
+    </p>
+
+    <p>
+        Tổng tiền:
+        <strong>
+            @Model.TotalAmount.ToString("N0") đ
+        </strong>
+    </p>
+
+    <p>
+        Hình thức:
+        @(Model.PaymentMethod == "COD"
+            ? "Thanh toán khi nhận hàng"
+            : "VNPay")
+    </p>
+
+    <a href="/order-lookup.html?id=@Model.OrderID"
+       class="btn btn-primary">
+        Tra cứu đơn hàng
+    </a>
+
+    <a href="/shop.html"
+       class="btn btn-primary">
+        Tiếp tục mua sắm
+    </a>
+
+</div>

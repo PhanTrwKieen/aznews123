@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using aznew.Models;
+using aznews.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace aznew.Components

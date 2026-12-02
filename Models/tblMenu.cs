@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace aznew.Models
+namespace aznews.Models
 {
     [Table("tblMenu")]
     public class tblMenu
